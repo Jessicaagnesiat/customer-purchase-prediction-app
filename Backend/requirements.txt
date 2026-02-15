@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+scikit-learn
+numy
+pydantic
+python-multipart
